@@ -48,3 +48,37 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 5. A new variable so that a course can contain one module
 6. A method in the course class to add a module to a course.
 7. A modified Course print method that prints the details of the course and the module
+### Testing Requirements Stage 2
+1. Create a new module with code "**CO452**" and title "**Programming Concepts**"
+3. Print out the details of this module (credit should be 0)
+2. Set the credit for this module to **15**
+3. Print out the details of this module again
+4. Print out the course's module details (exception thrown!)
+5. Add this module as part of the course
+6. Print out the details of the course's module
+
+### Student Testing
+
+*To be replaced by students own screen shot including the students own details*   
+
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
+
+*To be replaced by links to the students own text files*        
+
+[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-niccbebb/blob/master/app211-enrollments/tests/Testing%20Stage%201)
+[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+
+## BlueJ UML Design
+![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
+
+This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
+    
+[How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
+
+## Example Evaluation
+*Usually completed by the student*
+1. A course does not contain a list of students
+2. Course can only access a single Module
+3. There is no user interface and the program can only be used in BlueJ
+4. There is no connection between a Student and a Module
+5. No information can be stored on a students grades or marks
