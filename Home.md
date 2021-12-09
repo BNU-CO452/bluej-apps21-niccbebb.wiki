@@ -8,7 +8,7 @@ Welcome to the bluej-apps21-niccbebb wiki!
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {Student Course}
+## Course: {BSc (Hons) Data Science}
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Fri 13:00 Derek}
