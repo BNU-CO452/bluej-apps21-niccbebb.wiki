@@ -1,15 +1,13 @@
 Welcome to the bluej-apps21-niccbebb wiki! 
 # Nicole Chelsea Bebb
  ## Student ID: 22044097
- ### Course Name: BSc (Hons) Data Science
-
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {BSc (Hons) Data Science}
-A paragraph of your interests in computing and why you enrolled in your course
+## Course Name: BSc (Hons) Data Science
+I enrolled on the Data Science course because it is the fuel of the 21st century. 
 
 ## CO452 Lesson : {Fri 13:00 Derek}
 1. [App21-01-Enrollments]()   
