@@ -3,8 +3,8 @@
 
 ## Description (10 Marks)
 This game is called Covid Carnage.
-The aim of this game is to survive the pandemic and collect all the essentials needed to survive. 
-You must reach the end to win but will all the essentials picked up. If you miss an item you loose and covid get's you!
+The aim of this game is to survive the pandemic and collect all the essentials. 
+You must reach the end to win with all the essential items picked up. If you miss an item you loose and covid get's you!
 Be careful!   
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
