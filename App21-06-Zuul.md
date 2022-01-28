@@ -2,7 +2,10 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+This game is called Covid Carnage.
+The aim of this game is to survive the pandemic and collect all the essentials needed to survive. 
+You must reach the end to win but will all the essentials picked up. If you miss an item you loose and covid get's you!
+Be careful!   
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
