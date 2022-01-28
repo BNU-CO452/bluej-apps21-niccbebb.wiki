@@ -7,14 +7,6 @@ The aim of this game is to survive the pandemic and collect all the essentials.
 You must reach the end to win with all the essential items picked up. If you miss an item you loose and covid get's you!
 Be careful!   
 
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
-
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
