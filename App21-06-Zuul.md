@@ -44,7 +44,7 @@ This can be reversed engineered or created from scratch before coding is complet
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
+![Basic Design](https://github.com/BNU-CO452/bluej-apps21-niccbebb/blob/master/app216-zuul/UML%20Class%20Diagram.jpg)
 
 *The student should include a more detailed Class Diagram *
 
